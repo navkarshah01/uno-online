@@ -1,0 +1,570 @@
+{
+  "GN3SRR": {
+    "players": [
+      {
+        "name": "navkar",
+        "id": null,
+        "spectator": false
+      },
+      {
+        "name": "aagi",
+        "id": null,
+        "spectator": false
+      },
+      {
+        "name": "j",
+        "id": null,
+        "spectator": false
+      },
+      {
+        "name": "kk",
+        "id": null,
+        "spectator": true
+      },
+      {
+        "name": "k",
+        "id": null,
+        "spectator": false
+      },
+      {
+        "name": "h",
+        "id": null,
+        "spectator": false
+      }
+    ],
+    "hands": {
+      "aagi": [],
+      "j": [],
+      "kk": [],
+      "k": [],
+      "h": []
+    },
+    "drawPile": [
+      {
+        "type": "number",
+        "color": "green",
+        "value": 8
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 1
+      },
+      {
+        "type": "skip",
+        "color": "green"
+      },
+      {
+        "type": "reverse",
+        "color": "red"
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 4
+      },
+      {
+        "type": "draw2",
+        "color": "red"
+      },
+      {
+        "type": "reverse",
+        "color": "green"
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 5
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 9
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 4
+      },
+      {
+        "type": "wild"
+      },
+      {
+        "type": "draw2",
+        "color": "blue"
+      },
+      {
+        "type": "skip",
+        "color": "yellow"
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 4
+      },
+      {
+        "type": "wild4"
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 6
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 1
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 3
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 6
+      },
+      {
+        "type": "reverse",
+        "color": "blue"
+      },
+      {
+        "type": "reverse",
+        "color": "yellow"
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 4
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 3
+      },
+      {
+        "type": "wild"
+      },
+      {
+        "type": "skip",
+        "color": "blue"
+      },
+      {
+        "type": "skip",
+        "color": "green"
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 1
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 7
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 2
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 7
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 8
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 0
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 8
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 6
+      },
+      {
+        "type": "draw2",
+        "color": "green"
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 2
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 9
+      },
+      {
+        "type": "reverse",
+        "color": "blue"
+      },
+      {
+        "type": "draw2",
+        "color": "yellow"
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 4
+      },
+      {
+        "type": "draw2",
+        "color": "blue"
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 3
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 8
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 4
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 5
+      },
+      {
+        "type": "wild4"
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 7
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 1
+      },
+      {
+        "type": "wild4"
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 0
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 9
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 3
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 8
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 8
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 5
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 5
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 9
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 6
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 5
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 2
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 6
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 3
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 1
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 1
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 3
+      },
+      {
+        "type": "wild4"
+      },
+      {
+        "type": "skip",
+        "color": "red"
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 2
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 6
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 5
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 9
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 0
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 3
+      },
+      {
+        "type": "reverse",
+        "color": "red"
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 2
+      },
+      {
+        "type": "draw2",
+        "color": "red"
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 7
+      },
+      {
+        "type": "skip",
+        "color": "blue"
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 7
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 5
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 9
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 4
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 3
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 4
+      },
+      {
+        "type": "draw2",
+        "color": "yellow"
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 0
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 6
+      },
+      {
+        "type": "wild"
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 9
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 2
+      },
+      {
+        "type": "reverse",
+        "color": "green"
+      },
+      {
+        "type": "skip",
+        "color": "yellow"
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 2
+      },
+      {
+        "type": "draw2",
+        "color": "green"
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 2
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 8
+      },
+      {
+        "type": "wild"
+      },
+      {
+        "type": "reverse",
+        "color": "yellow"
+      },
+      {
+        "type": "number",
+        "color": "green",
+        "value": 6
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 1
+      },
+      {
+        "type": "number",
+        "color": "blue",
+        "value": 7
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 9
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 5
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 1
+      },
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 7
+      },
+      {
+        "type": "skip",
+        "color": "red"
+      },
+      {
+        "type": "number",
+        "color": "red",
+        "value": 7
+      }
+    ],
+    "discardPile": [
+      {
+        "type": "number",
+        "color": "yellow",
+        "value": 8
+      }
+    ],
+    "currentColor": "yellow",
+    "currentPlayer": 0,
+    "direction": 1,
+    "started": false,
+    "hostName": "navkar",
+    "unoDeclared": [],
+    "pendingDraw": 0,
+    "stackingType": null,
+    "chat": [
+      {
+        "name": "kk",
+        "text": "hi",
+        "ts": 1755092362561
+      }
+    ],
+    "scores": {
+      "aagi": 0,
+      "j": 0,
+      "kk": 0,
+      "k": 0,
+      "h": 0
+    },
+    "wild4Pending": null
+  }
+}

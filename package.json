@@ -1,0 +1,17 @@
+{
+  "name": "uno-advanced",
+  "version": "2.0.0",
+  "description": "UNO online with chat, stacking, wild+4 challenge, spectators, scoring, persistence",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "nanoid": "^5.0.7",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.7.5"
+  }
+}
